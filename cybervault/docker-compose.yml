@@ -1,0 +1,23 @@
+# Deliberately vulnerable lab services. Keep the Ubuntu VM disconnected
+# from production networks; verify firewall and egress isolation before use.
+services:
+  cv03-web-gateway:
+    build: ./cv03-web-gateway
+    ports:
+      - "${CTF_BIND_IP:-127.0.0.1}:5000:5000"
+    environment:
+      CV03_SECRET_KEY: "${CV03_SECRET_KEY:?Required}"
+      CV03_DEMO_PASSWORD: "${CV03_DEMO_PASSWORD:?Required}"
+      CV03_ADMIN_PASSWORD: "${CV03_ADMIN_PASSWORD:?Required}"
+    networks: [ctf-isolated]
+  cv06-final-server:
+    build: ./cv06-final-server
+    ports:
+      - "${CTF_BIND_IP:-127.0.0.1}:2222:22"
+    environment:
+      CV06_LAB_PASSWORD: "${CV06_LAB_PASSWORD:?Required}"
+    networks: [ctf-isolated]
+networks:
+  ctf-isolated:
+    driver: bridge
+    internal: true

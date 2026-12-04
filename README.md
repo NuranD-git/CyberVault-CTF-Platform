@@ -10,7 +10,7 @@ CyberVault is a six-stage Capture the Flag training lab built around a fictional
 
 - Flask and SQLite control platform with registration, login, password hashing, stage progression, flag validation, hints, scoring and artifact downloads.
 - Six progressive challenges across six cybersecurity domains.
-- File-based artifacts, an FTP service and two Docker-based challenge environments.
+- File-based artifacts, an FTP service and two Docker-based challenge environments. CV-05 is documented but its image is deliberately omitted.
 - Documented testing strategy, risk assessment, reset procedures and team responsibilities.
 
 ## Challenge roadmap
@@ -65,9 +65,9 @@ Python, Flask, SQLite, HTML/CSS/JavaScript, Docker Compose, Ubuntu Server, Kali 
 
 ## Implementation status
 
-The group report documents six challenge designs, early environment setup and CV-01 testing. The later source snapshot contains the Flask platform, FTP configuration and Docker challenge code. The full six-stage runtime test, reset behavior and network isolation have not been independently revalidated. CV-05 requires a separately obtained, authorized forensic image not included here. Challenge flags in source and artifacts are fictional lab values, not authentication credentials; this repository is not a spoiler-free player distribution.
+The group report documents six challenge designs, early environment setup and CV-01 testing. The later source snapshot contains the Flask platform, FTP configuration and Docker challenge code. The full six-stage runtime test, reset behavior and network isolation have not been independently revalidated. CV-05 is retained as a documented stage, but its forensic image is intentionally omitted at the maintainer's request. The normal six-stage progression cannot be completed in this snapshot without that image; no completion is claimed. Challenge flags in source and artifacts are fictional lab values, not authentication credentials; this repository is not a spoiler-free player distribution.
 
 ## Attribution
 
-Original collaborative project: [ChamikaR04/CTF_Box](https://github.com/ChamikaR04/CTF_Box). Portfolio snapshot based on [master commit 6c81406](https://github.com/ChamikaR04/CTF_Box/commit/6c814063f799d60278e51b814ed680c1de346a18), with team redistribution permission confirmed by the portfolio maintainer. Original team history remains upstream; this independent copy excludes old databases and private assignment material. No new open-source license is asserted.
+Original collaborative project: [ChamikaR04/CTF_Box](https://github.com/ChamikaR04/CTF_Box). Portfolio snapshot based on [master commit 6c81406](https://github.com/ChamikaR04/CTF_Box/commit/6c814063f799d60278e51b814ed680c1de346a18), with team redistribution permission confirmed by the portfolio maintainer. Original team history remains upstream; this independent copy excludes old databases and private assignment material. Portfolio changes include configurable lab credentials, loopback defaults, offline fonts, protected artifact storage and an internal Docker network. No new open-source license is asserted.
 

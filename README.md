@@ -62,6 +62,7 @@ Python, Flask, SQLite, HTML/CSS/JavaScript, Docker Compose, Ubuntu Server, Kali 
 - [Testing and current limitations](docs/TESTING.md)
 - [Team attribution and original commits](docs/CONTRIBUTIONS.md)
 - [Portfolio technical report (Markdown)](docs/TECHNICAL-REPORT.md)
+- [Portfolio technical report (PDF, 5 pages)](reports/CyberVault-CTF-Platform-Technical-Report.pdf)
 
 ## Implementation status
 

@@ -1,0 +1,366 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [6 0 R 8 0 R 13 0 R 15 0 R 22 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3580 >>
+stream
+0.07 0.15 0.23 rg 0 807 595 35 re f
+1 1 1 rg BT /B 10 Tf 1 0 0 1 40 820 Tm (CYBERVAULT  /  TECHNICAL PORTFOLIO) Tj ET
+0.03 0.43 0.45 rg BT /B 10 Tf 1 0 0 1 40 776 Tm (01 / PROJECT OVERVIEW) Tj ET
+0.12 0.18 0.25 rg BT /B 31 Tf 1 0 0 1 40 747 Tm (CyberVault) Tj ET
+0.30 0.39 0.46 rg BT /F 11 Tf 1 0 0 1 40 725 Tm (Capture the Flag Training Platform) Tj ET
+0.03 0.43 0.45 rg 40 713 515 2 re f
+0.03 0.43 0.45 rg BT /B 10 Tf 1 0 0 1 40 693 Tm (COLLABORATIVE CYBERSECURITY PROJECT | DECEMBER 2026) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 674 Tm (IE3132 - Penetration Testing | SLIIT | Group 22 | 2026) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 654 Tm (A six-stage educational cybersecurity lab built around a fictional incident at NexaCore Solutions.) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 641 Tm (Participants investigate evidence and services across steganography, networking, web security,) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 628 Tm (cryptography, digital forensics and Linux security.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 603 Tm (Project at a glance) Tj ET
+0.90 0.94 0.95 rg 40 569 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 582 Tm (Team project) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 582 Tm (Five-member group) Tj ET
+0.96 0.97 0.98 rg 40 546 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 559 Tm (Portfolio maintainer) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 559 Tm (NuranD-git) Tj ET
+0.90 0.94 0.95 rg 40 523 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 536 Tm (Primary role) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 536 Tm (Integration, Testing & Documentation) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 510 Tm (Executive summary) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 491 Tm (The original assignment establishes the scenario, challenge specifications, architecture and) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 478 Tm (testing strategy. A later source snapshot includes a Flask/SQLite control platform, downloadable) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 465 Tm (artifacts, FTP configuration and two container-based challenges. This portfolio edition documents) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 452 Tm (implementation evidence, individual contributions and subsequent privacy-conscious maintenance) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 439 Tm (changes.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 414 Tm (Objectives) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 395 Tm (Design a coherent progression across six cybersecurity domains; provide repeatable practice using) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 382 Tm (controlled artifacts and lab services; document testing, recovery and risk management; and isolate) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 369 Tm (intentionally vulnerable components from production networks.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 344 Tm (Release scope) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 325 Tm (A reviewed source-code snapshot, not a verified full six-stage release. CV-05 is documented but its) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 312 Tm (forensic evidence image is intentionally omitted. The original group report remains private; no) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 299 Tm (student numbers or private screenshots are reproduced here.) Tj ET
+0.75 0.82 0.84 rg 40 40 515 1 re f
+0.30 0.39 0.46 rg BT /F 8 Tf 1 0 0 1 40 24 Tm (CYBERVAULT | NuranD-git | 2026) Tj ET
+0.12 0.18 0.25 rg BT /B 9 Tf 1 0 0 1 530 24 Tm (01) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R /B 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4548 >>
+stream
+0.07 0.15 0.23 rg 0 807 595 35 re f
+1 1 1 rg BT /B 10 Tf 1 0 0 1 40 820 Tm (CYBERVAULT  /  TECHNICAL PORTFOLIO) Tj ET
+0.03 0.43 0.45 rg BT /B 10 Tf 1 0 0 1 40 776 Tm (02 / SYSTEM DESIGN) Tj ET
+0.12 0.18 0.25 rg BT /B 23 Tf 1 0 0 1 40 747 Tm (Architecture and challenge flow) Tj ET
+0.30 0.39 0.46 rg BT /F 11 Tf 1 0 0 1 40 725 Tm (Conceptual topology and implementation scope) Tj ET
+0.03 0.43 0.45 rg 40 713 515 2 re f
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 698 Tm (The original design separates the participant machine, Flask control layer, file repository and) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 685 Tm (challenge services. The diagram reflects the current source layout and intended network boundary,) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 672 Tm (not measured deployment behavior. [1, 2, 3]) Tj ET
+0.94 0.97 0.97 rg 40 497 515 125 re f
+0.03 0.43 0.45 rg BT /B 8 Tf 1 0 0 1 49 609 Tm (INTENDED ISOLATED LAB BOUNDARY) Tj ET
+0.13 0.25 0.34 rg 223 627 150 32 re f
+1 1 1 rg BT /B 9 Tf 1 0 0 1 230 646 Tm (Participant VM) Tj ET
+1 1 1 rg BT /F 8 Tf 1 0 0 1 230 634 Tm (Kali Linux / browser) Tj ET
+0.44 0.58 0.63 RG 0.7 w 298 627 m 298 603 l S
+0.13 0.25 0.34 rg 62 570 235 32 re f
+1 1 1 rg BT /B 9 Tf 1 0 0 1 69 589 Tm (Flask platform / 8080) Tj ET
+1 1 1 rg BT /F 8 Tf 1 0 0 1 69 577 Tm (SQLite control layer) Tj ET
+0.13 0.25 0.34 rg 315 570 215 32 re f
+1 1 1 rg BT /B 9 Tf 1 0 0 1 322 589 Tm (File repository) Tj ET
+1 1 1 rg BT /F 8 Tf 1 0 0 1 322 577 Tm (CV-01, CV-04; CV-05 omitted) Tj ET
+0.44 0.58 0.63 RG 0.7 w 297 586 m 315 586 l S
+0.44 0.58 0.63 RG 0.7 w 180 570 m 180 554 l S
+0.44 0.58 0.63 RG 0.7 w 130 554 m 470 554 l S
+0.44 0.58 0.63 RG 0.7 w 127 554 m 127 540 l S
+0.13 0.25 0.34 rg 62 508 128 32 re f
+1 1 1 rg BT /B 9 Tf 1 0 0 1 69 527 Tm (CV-02) Tj ET
+1 1 1 rg BT /F 8 Tf 1 0 0 1 69 515 Tm (FTP / 21) Tj ET
+0.44 0.58 0.63 RG 0.7 w 297 554 m 297 540 l S
+0.13 0.25 0.34 rg 232 508 128 32 re f
+1 1 1 rg BT /B 9 Tf 1 0 0 1 239 527 Tm (CV-03) Tj ET
+1 1 1 rg BT /F 8 Tf 1 0 0 1 239 515 Tm (Web / 5000) Tj ET
+0.44 0.58 0.63 RG 0.7 w 467 554 m 467 540 l S
+0.13 0.25 0.34 rg 402 508 128 32 re f
+1 1 1 rg BT /B 9 Tf 1 0 0 1 409 527 Tm (CV-06) Tj ET
+1 1 1 rg BT /F 8 Tf 1 0 0 1 409 515 Tm (SSH / 2222) Tj ET
+0.12 0.18 0.25 rg BT /F 9 Tf 1 0 0 1 40 483 Tm (Figure 1. Conceptual topology. Loopback defaults; verified Host-Only access optional.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 461 Tm (Six-stage progression) Tj ET
+0.90 0.94 0.95 rg 40 427 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 440 Tm (CV-01 | Hidden Message) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 440 Tm (Steganography / Easy / JPEG artifact) Tj ET
+0.96 0.97 0.98 rg 40 404 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 417 Tm (CV-02 | Network Trail) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 417 Tm (Networking / Easy / FTP service) Tj ET
+0.90 0.94 0.95 rg 40 381 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 394 Tm (CV-03 | Web Gateway) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 394 Tm (Web security / Moderate / container) Tj ET
+0.96 0.97 0.98 rg 40 358 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 371 Tm (CV-04 | Encrypted Note) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 371 Tm (Cryptography / Moderate / text artifact) Tj ET
+0.90 0.94 0.95 rg 40 335 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 348 Tm (CV-05 | Deleted Evidence) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 348 Tm (Digital forensics / Moderate-hard / image omitted) Tj ET
+0.96 0.97 0.98 rg 40 312 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 325 Tm (CV-06 | Final Server) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 325 Tm (Linux system security / Hard / container) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 299 Tm (Technology and functionality) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 280 Tm (Python, Flask, SQLite, HTML/CSS/JavaScript, Docker Compose, Ubuntu Server, Kali Linux, VirtualBox,) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 267 Tm (Bash and vsftpd. The control application includes registration, password hashing, login, flag) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 254 Tm (validation, sequential unlocks, hints, scoring, a scoreboard and authenticated artifact downloads.) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 241 Tm (Runtime behavior is pending validation.) Tj ET
+0.75 0.82 0.84 rg 40 40 515 1 re f
+0.30 0.39 0.46 rg BT /F 8 Tf 1 0 0 1 40 24 Tm (CYBERVAULT | NuranD-git | 2026) Tj ET
+0.12 0.18 0.25 rg BT /B 9 Tf 1 0 0 1 530 24 Tm (02) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R /B 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 281 550 293] /Border [0 0 0] /A << /S /URI /URI (https://github.com/ChamikaR04/CTF_Box) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 266 550 278] /Border [0 0 0] /A << /S /URI /URI (https://github.com/ChamikaR04/CTF_Box/commit/2861b3991f38edd0b74cb4c7d22cd88e2cc17693) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 251 550 263] /Border [0 0 0] /A << /S /URI /URI (https://github.com/ChamikaR04/CTF_Box/commit/6c814063f799d60278e51b814ed680c1de346a18) >> >>
+endobj
+12 0 obj
+<< /Length 4694 >>
+stream
+0.07 0.15 0.23 rg 0 807 595 35 re f
+1 1 1 rg BT /B 10 Tf 1 0 0 1 40 820 Tm (CYBERVAULT  /  TECHNICAL PORTFOLIO) Tj ET
+0.03 0.43 0.45 rg BT /B 10 Tf 1 0 0 1 40 776 Tm (03 / INDIVIDUAL CONTRIBUTION) Tj ET
+0.12 0.18 0.25 rg BT /B 23 Tf 1 0 0 1 40 747 Tm (Integration, testing & documentation) Tj ET
+0.30 0.39 0.46 rg BT /F 11 Tf 1 0 0 1 40 725 Tm (NuranD-git | Member 5) Tj ET
+0.03 0.43 0.45 rg 40 713 515 2 re f
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 698 Tm (The following statements derive from the original group report, implementation timeline and) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 685 Tm (verified upstream commits. They do not imply sole authorship of the platform or all six challenges.) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 672 Tm ([1, 2]) Tj ET
+0.90 0.94 0.95 rg 40 624 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 650 Tm (18 Sep 2026 / report p. 10) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 650 Tm (Prepared the CV-01 downloadable challenge package, including) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 637 Tm (clean master and participant versions.) Tj ET
+0.96 0.97 0.98 rg 40 588 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 614 Tm (19 Sep 2026 / report p. 10) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 614 Tm (Performed the documented CV-01 end-to-end test of metadata-based) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 601 Tm (flag recovery.) Tj ET
+0.90 0.94 0.95 rg 40 552 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 578 Tm (22 Sep 2026 / report p. 10) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 578 Tm (Documented the CV-01 recovery procedure using a clean master) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 565 Tm (image.) Tj ET
+0.96 0.97 0.98 rg 40 503 515 49 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 542 Tm (Report pp. 13, 20) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 542 Tm (Created testing and risk tables, contribution matrix and appendix) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 529 Tm (structure; reviewed consistency and wording across all six) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 516 Tm (stages.) Tj ET
+0.90 0.94 0.95 rg 40 454 515 49 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 493 Tm (11 Oct 2026 / 2861b39) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 493 Tm (Committed deployment integration changes across 14 files,) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 480 Tm (including application, service configuration, dependencies and) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 467 Tm (documentation.) Tj ET
+0.96 0.97 0.98 rg 40 431 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 444 Tm (11 Oct 2026 / 6c81406) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 444 Tm (Removed three obsolete challenge asset files.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 418 Tm (Team attribution) Tj ET
+0.90 0.94 0.95 rg 40 384 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 397 Tm (Member 1) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 397 Tm (Platform & architecture) Tj ET
+0.96 0.97 0.98 rg 40 361 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 374 Tm (Member 2) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 374 Tm (CV-01 and CV-02 challenge design) Tj ET
+0.90 0.94 0.95 rg 40 338 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 351 Tm (Member 3) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 351 Tm (CV-04 and CV-05 challenge design) Tj ET
+0.96 0.97 0.98 rg 40 315 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 328 Tm (Member 4) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 328 Tm (CV-03 and CV-06 challenge design) Tj ET
+0.90 0.94 0.95 rg 40 292 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 305 Tm (Member 5 / NuranD-git) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 305 Tm (Integration, testing & documentation) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 284 Tm (Original team repository) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 269 Tm (Deployment integration commit 2861b39) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 254 Tm (Asset cleanup commit 6c81406) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 239 Tm (Redistribution permission was confirmed by the maintainer. Team roles are retained without) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 226 Tm (publishing student numbers or other private identifiers. Subsequent portfolio maintenance is) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 213 Tm (distinct from original assignment contributions.) Tj ET
+0.75 0.82 0.84 rg 40 40 515 1 re f
+0.30 0.39 0.46 rg BT /F 8 Tf 1 0 0 1 40 24 Tm (CYBERVAULT | NuranD-git | 2026) Tj ET
+0.12 0.18 0.25 rg BT /B 9 Tf 1 0 0 1 530 24 Tm (03) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R /B 4 0 R >> >> /Contents 12 0 R /Annots [9 0 R 10 0 R 11 0 R] >>
+endobj
+14 0 obj
+<< /Length 4733 >>
+stream
+0.07 0.15 0.23 rg 0 807 595 35 re f
+1 1 1 rg BT /B 10 Tf 1 0 0 1 40 820 Tm (CYBERVAULT  /  TECHNICAL PORTFOLIO) Tj ET
+0.03 0.43 0.45 rg BT /B 10 Tf 1 0 0 1 40 776 Tm (04 / SECURITY REVIEW) Tj ET
+0.12 0.18 0.25 rg BT /B 23 Tf 1 0 0 1 40 747 Tm (Publication and lab safeguards) Tj ET
+0.30 0.39 0.46 rg BT /F 11 Tf 1 0 0 1 40 725 Tm (Portfolio revisions and residual risk) Tj ET
+0.03 0.43 0.45 rg 40 713 515 2 re f
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 698 Tm (These changes were committed to the independent private portfolio repository after the original) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 685 Tm (group work. They reduce unnecessary exposure without claiming production safety. [3]) Tj ET
+0.90 0.94 0.95 rg 40 624 515 49 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 663 Tm (Credentials and keys) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 663 Tm (Hardcoded lab passwords and the CV-03 session secret replaced) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 650 Tm (with environment variables. A blank .env.example documents) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 637 Tm (required values; real .env files are ignored.) Tj ET
+0.96 0.97 0.98 rg 40 575 515 49 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 614 Tm (Service exposure) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 614 Tm (Main Flask app and FTP default to loopback. Compose publishes on) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 601 Tm (loopback by default and requests an internal bridge; actual) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 588 Tm (reachability and egress are unverified.) Tj ET
+0.90 0.94 0.95 rg 40 552 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 565 Tm (External browser requests) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 565 Tm (Google Fonts references removed; local font fallbacks remain.) Tj ET
+0.96 0.97 0.98 rg 40 516 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 542 Tm (Artifact access) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 542 Tm (Challenge files moved outside the public static directory; the) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 529 Tm (authenticated, prerequisite-checked download handler is used.) Tj ET
+0.90 0.94 0.95 rg 40 480 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 506 Tm (Challenge spoilers) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 506 Tm (Fictional flags and intentional challenge weaknesses retained) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 493 Tm (with an educational-use warning. Not a spoiler-free distribution.) Tj ET
+0.96 0.97 0.98 rg 40 431 515 49 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 470 Tm (Privacy and provenance) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 470 Tm (Historical SQLite database, CV-05 image, private group report and) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 457 Tm (screenshots excluded. No student registration numbers are) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 444 Tm (reproduced.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 418 Tm (Risk and safe operation) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 399 Tm (Network isolation: use disposable authorized VMs on a verified Host-Only network. Check VM) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 386 Tm (adapters, firewall rules, listening interfaces, published ports and denied egress. The internal) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 373 Tm (Docker bridge alone is not proof of isolation.) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 353 Tm (Recovery: restore file challenges from approved masters and recreate service environments from) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 340 Tm (clean configurations. Reset and repeated-use behavior must be tested.) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 320 Tm (Residual risk: the lab contains intentional vulnerabilities. The control platform has no) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 307 Tm (demonstrated production TLS, CSRF protection, rate limiting or comprehensive audit logging. The FTP) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 294 Tm (setup changes system configuration; use a dedicated disposable VM.) Tj ET
+0.03 0.43 0.45 rg BT /B 10 Tf 1 0 0 1 40 269 Tm (EDUCATIONAL USE ONLY) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 250 Tm (Never deploy these intentionally vulnerable services on the public internet, campus network or a) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 237 Tm (production system. Use fresh lab-only credentials; never reuse personal or institutional passwords.) Tj ET
+0.75 0.82 0.84 rg 40 40 515 1 re f
+0.30 0.39 0.46 rg BT /F 8 Tf 1 0 0 1 40 24 Tm (CYBERVAULT | NuranD-git | 2026) Tj ET
+0.12 0.18 0.25 rg BT /B 9 Tf 1 0 0 1 530 24 Tm (04) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R /B 4 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 293 550 305] /Border [0 0 0] /A << /S /URI /URI (https://github.com/ChamikaR04/CTF_Box/commit/6c814063f799d60278e51b814ed680c1de346a18) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 278 550 290] /Border [0 0 0] /A << /S /URI /URI (https://github.com/NuranD-git/CyberVault-CTF-Platform/commit/55fb687cb2f37613998636034b05bc5bd656ba46) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 263 550 275] /Border [0 0 0] /A << /S /URI /URI (https://flask.palletsprojects.com/) >> >>
+endobj
+19 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 248 550 260] /Border [0 0 0] /A << /S /URI /URI (https://docs.docker.com/) >> >>
+endobj
+20 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 233 550 245] /Border [0 0 0] /A << /S /URI /URI (https://www.virtualbox.org/manual/) >> >>
+endobj
+21 0 obj
+<< /Length 4371 >>
+stream
+0.07 0.15 0.23 rg 0 807 595 35 re f
+1 1 1 rg BT /B 10 Tf 1 0 0 1 40 820 Tm (CYBERVAULT  /  TECHNICAL PORTFOLIO) Tj ET
+0.03 0.43 0.45 rg BT /B 10 Tf 1 0 0 1 40 776 Tm (05 / VALIDATION AND REFERENCES) Tj ET
+0.12 0.18 0.25 rg BT /B 23 Tf 1 0 0 1 40 747 Tm (Evidence, limits and next steps) Tj ET
+0.30 0.39 0.46 rg BT /F 11 Tf 1 0 0 1 40 725 Tm (Documented results versus outstanding tests) Tj ET
+0.03 0.43 0.45 rg 40 713 515 2 re f
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 698 Tm (The assignment report records early VM setup and a CV-01 test; the full testing table is unfilled) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 685 Tm (and Appendix E describes later tests as planned. October source commits show later implementation) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 672 Tm (work, not independent proof of all runtime tests. [1, 2, 3]) Tj ET
+0.90 0.94 0.95 rg 40 624 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 650 Tm (Original CV-01 test) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 650 Tm (Documented 19 September 2026; reset method documented 22) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 637 Tm (September.) Tj ET
+0.96 0.97 0.98 rg 40 601 515 23 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 614 Tm (Registration and login) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 614 Tm (Pending runtime validation of revised portfolio copy.) Tj ET
+0.90 0.94 0.95 rg 40 565 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 591 Tm (Flags, progression, hints,) Tj ET
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 578 Tm (scoring) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 591 Tm (Pending functional tests; CV-05 blocks normal completion.) Tj ET
+0.96 0.97 0.98 rg 40 529 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 555 Tm (Artifact access, services,) Tj ET
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 542 Tm (reset) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 555 Tm (Pending authorized isolated runtime tests.) Tj ET
+0.90 0.94 0.95 rg 40 493 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 519 Tm (CV-05 evidence recovery) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 519 Tm (Not available; image intentionally excluded at maintainer) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 506 Tm (request.) Tj ET
+0.96 0.97 0.98 rg 40 457 515 36 re f
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 483 Tm (Isolation, denied egress,) Tj ET
+0.12 0.18 0.25 rg BT /B 9.3 Tf 1 0 0 1 47 470 Tm (logging) Tj ET
+0.12 0.18 0.25 rg BT /F 9.3 Tf 1 0 0 1 220 483 Tm (Pending validation; no pass claim.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 444 Tm (Learning outcomes and conclusion) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 425 Tm (CyberVault demonstrates collaborative lab design, integration, functional testing of an original) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 412 Tm (challenge, test planning, risk assessment, Git-based maintenance and technical documentation. This) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 399 Tm (portfolio edition preserves the group work and documents later publication safeguards. Validate) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 386 Tm (included components in an isolated VM and record results without claiming a complete six-stage run.) Tj ET
+0.03 0.43 0.45 rg BT /B 13 Tf 1 0 0 1 40 361 Tm (Evidence and references) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 342 Tm ([1] Group 22, CTF Play Box Design & Implementation Documentation: CyberVault, IE3132, 2026. Design) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 329 Tm (pp. 2-8; timeline pp. 9-10; validation and contributions pp. 12-13; diagrams pp. 17-18; individual) Tj ET
+0.12 0.18 0.25 rg BT /F 10 Tf 1 0 0 1 40 316 Tm (evidence pp. 19-20. Private source, not redistributed.) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 296 Tm ([2] Original repository / source snapshot 6c81406) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 281 Tm ([3] Portfolio source / reviewed import 55fb687) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 266 Tm (Flask documentation) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 251 Tm (Docker documentation) Tj ET
+0.02 0.34 0.54 rg BT /B 9.3 Tf 1 0 0 1 40 236 Tm (VirtualBox manual) Tj ET
+0.75 0.82 0.84 rg 40 40 515 1 re f
+0.30 0.39 0.46 rg BT /F 8 Tf 1 0 0 1 40 24 Tm (CYBERVAULT | NuranD-git | 2026) Tj ET
+0.12 0.18 0.25 rg BT /B 9 Tf 1 0 0 1 530 24 Tm (05) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F 3 0 R /B 4 0 R >> >> /Contents 21 0 R /Annots [16 0 R 17 0 R 18 0 R 19 0 R 20 0 R] >>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000142 00000 n 
+0000000212 00000 n 
+0000000287 00000 n 
+0000003918 00000 n 
+0000004052 00000 n 
+0000008651 00000 n 
+0000008785 00000 n 
+0000008935 00000 n 
+0000009134 00000 n 
+0000009333 00000 n 
+0000014079 00000 n 
+0000014245 00000 n 
+0000019030 00000 n 
+0000019166 00000 n 
+0000019365 00000 n 
+0000019580 00000 n 
+0000019728 00000 n 
+0000019866 00000 n 
+0000020014 00000 n 
+0000024437 00000 n 
+trailer
+<< /Size 23 /Root 1 0 R >>
+startxref
+24618
+%%EOF

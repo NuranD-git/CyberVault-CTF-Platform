@@ -64,6 +64,12 @@ Python, Flask, SQLite, HTML/CSS/JavaScript, Docker Compose, Ubuntu Server, Kali 
 - [Portfolio technical report (Markdown)](docs/TECHNICAL-REPORT.md)
 - [Portfolio technical report (PDF, 5 pages)](reports/CyberVault-CTF-Platform-Technical-Report.pdf)
 
+## Automated validation
+
+[![Offline validation](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/workflows/offline-validation.yml/badge.svg)](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/workflows/offline-validation.yml)
+
+On December 4, 2026, the [verified CI run](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/runs/47350976918) passed all 10 offline control-plane regression tests, Python compilation checks and shell syntax checks. These tests use temporary databases and Flask's test client without deploying vulnerable services. See [testing evidence](docs/TESTING.md) for the scope and outstanding checks. The standalone PDF documents the earlier portfolio snapshot; this README and testing document record the subsequent CI results.
+
 ## Implementation status
 
 The group report documents six challenge designs, early environment setup and CV-01 testing. The later source snapshot contains the Flask platform, FTP configuration and Docker challenge code. The full six-stage runtime test, reset behavior and network isolation have not been independently revalidated. CV-05 is retained as a documented stage, but its forensic image is intentionally omitted at the maintainer's request. The normal six-stage progression cannot be completed in this snapshot without that image; no completion is claimed. Challenge flags in source and artifacts are fictional lab values, not authentication credentials; this repository is not a spoiler-free player distribution.

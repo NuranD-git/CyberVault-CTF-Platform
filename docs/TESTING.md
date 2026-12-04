@@ -17,3 +17,7 @@ The group report records an end-to-end CV-01 test on September 19, 2026, and a r
 | Logging and repeat/concurrent use | Pending |
 
 Do not mark pending tests as passed until results are recorded in an authorized isolated VM. Test with disposable fictional accounts and redact credentials and personal identifiers from evidence.
+
+## Repeatable offline checks
+
+Run `python -m unittest discover -s tests -v` after installing the declared requirements in a disposable Python environment. The suite uses Flask's test client, temporary SQLite databases and fictional accounts; it does not listen on a network interface or run any vulnerable challenge service. Syntax checks cover both Python applications and the shell scripts. The automated workflow records actual pass/fail results when GitHub Actions is available. No runtime pass is claimed until an execution result is observed.
